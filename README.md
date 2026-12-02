@@ -26,7 +26,7 @@ A compound capability most practitioners don't have: GRC fluency *and* cloud sec
 
 **Current focus:** GRC Analyst → Cloud Security Engineer, building at the intersection the whole way
 
-**Available for:** Remote GRC Analyst roles · Fractional GRC & cloud security engagements
+**Available for:** Atlanta-based on-site and hybrid GRC Analyst roles & Remote GRC Analyst roles · Fractional GRC & cloud security engagements
 
 ---
 
@@ -40,6 +40,7 @@ A compound capability most practitioners don't have: GRC fluency *and* cloud sec
 | [grc-trustpath-usable-security](https://github.com/DaraStaysCurious/grc-trustpath-usable-security) | SOC 2 · NIST CSF | B2B SaaS | Human risk · secure design · UX-informed controls |
 | grc-converge-capstone *(coming soon)* | ISO 27001 · SOC 2 · PCI DSS v4.0 · NIST CSF · GDPR | Multi-framework | OHS + UX + GRC threads unified |
 | [risk-assessment-methodology](https://github.com/DaraStaysCurious/risk-assessment-methodology) | NIST 800-30 · ISO 27005 | Cross-industry | OHS audit methodology as GRC framework |
+| [alderwick-risk-register](https://github.com/DaraStaysCurious/alderwick-risk-register) | Risk scoring · risk treatment · WCAG 2.2 AA | Healthcare / EHR SaaS | Risk register turned into a tested, accessible dashboard with owners, dates and approval rules |
 | secure-design-framework *(coming soon)* | NIST CSF · Design Thinking | B2B SaaS | Design Thinking + Secure Design intersection |
 
 ---
@@ -54,10 +55,12 @@ A compound capability most practitioners don't have: GRC fluency *and* cloud sec
 
 **Earned:**
 - CompTIA Security+ (SY0-701)
+- MasterMind ISO 27001 Lead Auditor
+- Certified GRC Engineer - Auditor (CGE-AUD)
 
 **In progress:**
 - AWS Certified Cloud Practitioner
-- Cisco CCNA
+- MasterMind ISO 42001 Lead Auditor
 
 ---
 
@@ -81,4 +84,4 @@ A compound capability most practitioners don't have: GRC fluency *and* cloud sec
 
 ---
 
-*Based in both Atlanta, GA and San Miguel de Allende, Mexico. Open to fully remote GRC analyst roles.*
+*Based in Atlanta, GA. Open to fully remote, or Atlanta-based on-site and hybrid GRC analyst roles.*
