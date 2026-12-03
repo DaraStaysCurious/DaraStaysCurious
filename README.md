@@ -41,6 +41,7 @@ A compound capability most practitioners don't have: GRC fluency *and* cloud sec
 | grc-converge-capstone *(coming soon)* | ISO 27001 · SOC 2 · PCI DSS v4.0 · NIST CSF · GDPR | Multi-framework | OHS + UX + GRC threads unified |
 | [risk-assessment-methodology](https://github.com/DaraStaysCurious/risk-assessment-methodology) | NIST 800-30 · ISO 27005 | Cross-industry | OHS audit methodology as GRC framework |
 | [alderwick-risk-register](https://github.com/DaraStaysCurious/alderwick-risk-register) | Risk scoring · risk treatment · WCAG 2.2 AA | Healthcare / EHR SaaS | Risk register turned into a tested, accessible dashboard with owners, dates and approval rules |
+| [access-control-crosswalk](https://github.com/DaraStaysCurious/access-control-crosswalk) | NIST CSF 2.0 · NIST 800-53 · ISO 27001 · SOC 2 | Cross-industry | Identity and access controls mapped across four frameworks, with each link labeled by how far to trust it |
 | secure-design-framework *(coming soon)* | NIST CSF · Design Thinking | B2B SaaS | Design Thinking + Secure Design intersection |
 
 ---
